@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-02",
+  "generated": "2026-12-03",
   "repos": [
     {
       "name": ".github",
       "kinds": {
         "actions": {
-          "files": 7,
+          "files": 9,
           "tools": [
             {
               "name": "prettier",
@@ -39,7 +39,7 @@
           ]
         },
         "md": {
-          "files": 2,
+          "files": 3,
           "tools": [
             {
               "name": "prettier",
@@ -74,7 +74,7 @@
           ]
         },
         "yaml": {
-          "files": 4,
+          "files": 9,
           "tools": [
             {
               "name": "prettier",
@@ -212,7 +212,7 @@
           ]
         },
         "js": {
-          "files": 1,
+          "files": 2,
           "tools": [
             {
               "name": "prettier",
@@ -255,7 +255,7 @@
           ]
         },
         "php": {
-          "files": 51,
+          "files": 54,
           "tools": [
             {
               "name": "phpcs",
@@ -311,7 +311,7 @@
           ]
         },
         "css": {
-          "files": 64,
+          "files": 69,
           "tools": [
             {
               "name": "prettier",
@@ -367,7 +367,7 @@
           ]
         },
         "php": {
-          "files": 12,
+          "files": 13,
           "tools": [
             {
               "name": "phpcs",
@@ -385,6 +385,92 @@
         },
         "yaml": {
           "files": 2,
+          "tools": [
+            {
+              "name": "prettier",
+              "required": false
+            },
+            {
+              "name": "yamllint",
+              "required": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "LeastPrivilegeGroups",
+      "kinds": {
+        "actions": {
+          "files": 4,
+          "tools": [
+            {
+              "name": "prettier",
+              "required": false
+            },
+            {
+              "name": "yamllint",
+              "required": false
+            },
+            {
+              "name": "actionlint",
+              "required": false
+            },
+            {
+              "name": "zizmor",
+              "required": false
+            }
+          ]
+        },
+        "json": {
+          "files": 5,
+          "tools": [
+            {
+              "name": "prettier",
+              "required": false
+            },
+            {
+              "name": "biome",
+              "required": false
+            },
+            {
+              "name": "banana",
+              "required": false
+            }
+          ]
+        },
+        "md": {
+          "files": 1,
+          "tools": [
+            {
+              "name": "prettier",
+              "required": false
+            },
+            {
+              "name": "rumdl",
+              "required": false
+            }
+          ]
+        },
+        "php": {
+          "files": 3,
+          "tools": [
+            {
+              "name": "phpcs",
+              "required": false
+            },
+            {
+              "name": "parallel-lint",
+              "required": false
+            },
+            {
+              "name": "phan",
+              "required": false
+            }
+          ]
+        },
+        "yaml": {
+          "files": 1,
           "tools": [
             {
               "name": "prettier",
@@ -621,7 +707,7 @@
             }
           ]
         },
-        "js": {
+        "css": {
           "files": 1,
           "tools": [
             {
@@ -634,8 +720,21 @@
             }
           ]
         },
+        "js": {
+          "files": 3,
+          "tools": [
+            {
+              "name": "prettier",
+              "required": false
+            },
+            {
+              "name": "biome",
+              "required": false
+            }
+          ]
+        },
         "json": {
-          "files": 5,
+          "files": 6,
           "tools": [
             {
               "name": "prettier",
@@ -665,7 +764,7 @@
           ]
         },
         "php": {
-          "files": 38,
+          "files": 59,
           "tools": [
             {
               "name": "phpcs",
@@ -765,7 +864,7 @@
           ]
         },
         "go": {
-          "files": 28,
+          "files": 30,
           "tools": [
             {
               "name": "golangci-lint",
@@ -918,7 +1017,7 @@
           ]
         },
         "php": {
-          "files": 18,
+          "files": 20,
           "tools": [
             {
               "name": "phpcs",
@@ -944,7 +1043,7 @@
           ]
         },
         "yaml": {
-          "files": 7,
+          "files": 9,
           "tools": [
             {
               "name": "prettier",
@@ -1188,7 +1287,12 @@
         },
         "php": {
           "files": 4,
-          "tools": []
+          "tools": [
+            {
+              "name": "phpcs",
+              "required": false
+            }
+          ]
         },
         "toml": {
           "files": 1,
@@ -1213,7 +1317,7 @@
       "name": "infra",
       "kinds": {
         "actions": {
-          "files": 11,
+          "files": 15,
           "tools": [
             {
               "name": "prettier",
@@ -1243,7 +1347,7 @@
           ]
         },
         "json": {
-          "files": 1,
+          "files": 2,
           "tools": [
             {
               "name": "prettier",
@@ -1282,7 +1386,7 @@
           ]
         },
         "sh": {
-          "files": 7,
+          "files": 8,
           "tools": [
             {
               "name": "shellcheck",
@@ -1291,7 +1395,7 @@
           ]
         },
         "tf": {
-          "files": 79,
+          "files": 82,
           "tools": [
             {
               "name": "tflint",
@@ -1480,12 +1584,38 @@
       "name": "maintenance",
       "kinds": {
         "actions": {
-          "files": 1,
-          "tools": []
+          "files": 2,
+          "tools": [
+            {
+              "name": "prettier",
+              "required": false
+            },
+            {
+              "name": "yamllint",
+              "required": false
+            },
+            {
+              "name": "actionlint",
+              "required": false
+            },
+            {
+              "name": "zizmor",
+              "required": false
+            }
+          ]
         },
         "md": {
           "files": 1,
-          "tools": []
+          "tools": [
+            {
+              "name": "prettier",
+              "required": false
+            },
+            {
+              "name": "rumdl",
+              "required": false
+            }
+          ]
         }
       }
     },
@@ -1514,7 +1644,7 @@
           ]
         },
         "json": {
-          "files": 2,
+          "files": 3,
           "tools": [
             {
               "name": "prettier",
@@ -1680,19 +1810,6 @@
           ]
         },
         "css": {
-          "files": 24,
-          "tools": [
-            {
-              "name": "prettier",
-              "required": false
-            },
-            {
-              "name": "biome",
-              "required": false
-            }
-          ]
-        },
-        "js": {
           "files": 23,
           "tools": [
             {
@@ -1705,8 +1822,21 @@
             }
           ]
         },
+        "js": {
+          "files": 22,
+          "tools": [
+            {
+              "name": "prettier",
+              "required": false
+            },
+            {
+              "name": "biome",
+              "required": false
+            }
+          ]
+        },
         "json": {
-          "files": 28,
+          "files": 27,
           "tools": [
             {
               "name": "prettier",
@@ -2145,7 +2275,12 @@
         },
         "php": {
           "files": 4,
-          "tools": []
+          "tools": [
+            {
+              "name": "phpcs",
+              "required": false
+            }
+          ]
         },
         "toml": {
           "files": 1,
