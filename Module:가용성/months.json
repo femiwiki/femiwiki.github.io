@@ -700,16 +700,16 @@
     "month": "2026-12",
     "checks": {
       "API": {
-        "hours": 363,
-        "uptime": 0.998672
+        "hours": 379,
+        "uptime": 0.998728
       },
       "GA4 세션": {
         "hours": 744,
-        "uptime": 0.486559
+        "uptime": 0.508065
       },
       "페미위키:대문": {
-        "hours": 363,
-        "uptime": 0.999803
+        "hours": 379,
+        "uptime": 0.999811
       }
     }
   }
