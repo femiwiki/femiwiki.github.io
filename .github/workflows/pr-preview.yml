@@ -43,7 +43,7 @@ jobs:
         run: scripts/chart-renderer.sh >> "$GITHUB_OUTPUT"
 
       - if: github.event.action != 'closed'
-        uses: chaotic-ground/wikven/actions/bake@79c58df9b0fd9a92143c3cd76e0e677f9de10d45  # v1.2.0
+        uses: chaotic-ground/wikven/actions/bake@bf2aac74bc64d7b212346771f4f70a5a26c07db7  # v1.5.1
         with:
           hosts: host.docker.internal=${{ steps.renderer.outputs.address }}
           source: .
