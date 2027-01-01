@@ -700,16 +700,33 @@
     "month": "2026-12",
     "checks": {
       "API": {
-        "hours": 735,
-        "uptime": 0.999198
+        "hours": 743,
+        "uptime": 0.99916
       },
       "GA4 세션": {
         "hours": 744,
-        "uptime": 0.984725
+        "uptime": 1
       },
       "페미위키:대문": {
-        "hours": 735,
-        "uptime": 0.999903
+        "hours": 743,
+        "uptime": 0.999904
+      }
+    }
+  },
+  {
+    "month": "2027-01",
+    "checks": {
+      "API": {
+        "hours": 16,
+        "uptime": 1
+      },
+      "GA4 세션": {
+        "hours": 744,
+        "uptime": 0.018817
+      },
+      "페미위키:대문": {
+        "hours": 16,
+        "uptime": 0.998925
       }
     }
   }
