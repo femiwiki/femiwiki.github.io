@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-03",
+  "generated": "2027-01-02",
   "repos": [
     {
       "name": ".github",
       "kinds": {
         "actions": {
-          "files": 9,
+          "files": 12,
           "tools": [
             {
               "name": "prettier",
@@ -92,7 +92,7 @@
       "name": "DelayedJobQueue",
       "kinds": {
         "actions": {
-          "files": 4,
+          "files": 5,
           "tools": [
             {
               "name": "prettier",
@@ -255,7 +255,7 @@
           ]
         },
         "php": {
-          "files": 54,
+          "files": 53,
           "tools": [
             {
               "name": "phpcs",
@@ -272,7 +272,7 @@
           ]
         },
         "yaml": {
-          "files": 1,
+          "files": 2,
           "tools": [
             {
               "name": "prettier",
@@ -290,7 +290,7 @@
       "name": "FemiwikiSkin",
       "kinds": {
         "actions": {
-          "files": 8,
+          "files": 9,
           "tools": [
             {
               "name": "prettier",
@@ -311,7 +311,7 @@
           ]
         },
         "css": {
-          "files": 69,
+          "files": 71,
           "tools": [
             {
               "name": "prettier",
@@ -402,7 +402,7 @@
       "name": "LeastPrivilegeGroups",
       "kinds": {
         "actions": {
-          "files": 4,
+          "files": 6,
           "tools": [
             {
               "name": "prettier",
@@ -423,7 +423,7 @@
           ]
         },
         "json": {
-          "files": 5,
+          "files": 7,
           "tools": [
             {
               "name": "prettier",
@@ -440,7 +440,7 @@
           ]
         },
         "md": {
-          "files": 1,
+          "files": 2,
           "tools": [
             {
               "name": "prettier",
@@ -488,7 +488,7 @@
       "name": "OOUIFemiwikiTheme",
       "kinds": {
         "actions": {
-          "files": 2,
+          "files": 3,
           "tools": [
             {
               "name": "prettier",
@@ -601,7 +601,7 @@
       "name": "PropertySuggesterLocalStats",
       "kinds": {
         "actions": {
-          "files": 4,
+          "files": 5,
           "tools": [
             {
               "name": "prettier",
@@ -687,7 +687,7 @@
       "name": "UnifiedExtensionForFemiwiki",
       "kinds": {
         "actions": {
-          "files": 4,
+          "files": 5,
           "tools": [
             {
               "name": "prettier",
@@ -764,7 +764,7 @@
           ]
         },
         "php": {
-          "files": 59,
+          "files": 62,
           "tools": [
             {
               "name": "phpcs",
@@ -796,10 +796,88 @@
       }
     },
     {
+      "name": "activitypub-keys",
+      "kinds": {
+        "actions": {
+          "files": 3,
+          "tools": [
+            {
+              "name": "prettier",
+              "required": false
+            },
+            {
+              "name": "yamllint",
+              "required": false
+            },
+            {
+              "name": "actionlint",
+              "required": false
+            },
+            {
+              "name": "zizmor",
+              "required": false
+            }
+          ]
+        },
+        "json": {
+          "files": 4,
+          "tools": [
+            {
+              "name": "prettier",
+              "required": false
+            },
+            {
+              "name": "biome",
+              "required": false
+            }
+          ]
+        },
+        "md": {
+          "files": 2,
+          "tools": [
+            {
+              "name": "prettier",
+              "required": false
+            },
+            {
+              "name": "rumdl",
+              "required": false
+            }
+          ]
+        },
+        "php": {
+          "files": 13,
+          "tools": [
+            {
+              "name": "phpcs",
+              "required": false
+            }
+          ]
+        },
+        "toml": {
+          "files": 1,
+          "tools": []
+        },
+        "yaml": {
+          "files": 1,
+          "tools": [
+            {
+              "name": "prettier",
+              "required": false
+            },
+            {
+              "name": "yamllint",
+              "required": false
+            }
+          ]
+        }
+      }
+    },
+    {
       "name": "caddy-cloudfront-ip",
       "kinds": {
         "actions": {
-          "files": 4,
+          "files": 5,
           "tools": []
         },
         "go": {
@@ -834,7 +912,7 @@
       "name": "caddy-mwcache",
       "kinds": {
         "actions": {
-          "files": 6,
+          "files": 7,
           "tools": [
             {
               "name": "prettier",
@@ -939,7 +1017,7 @@
       "name": "docker-mediawiki",
       "kinds": {
         "actions": {
-          "files": 15,
+          "files": 17,
           "tools": [
             {
               "name": "prettier",
@@ -1061,7 +1139,7 @@
       "name": "femiwiki",
       "kinds": {
         "actions": {
-          "files": 2,
+          "files": 3,
           "tools": [
             {
               "name": "prettier",
@@ -1117,7 +1195,7 @@
       "name": "femiwiki.github.io",
       "kinds": {
         "actions": {
-          "files": 6,
+          "files": 7,
           "tools": [
             {
               "name": "prettier",
@@ -1286,7 +1364,7 @@
           ]
         },
         "php": {
-          "files": 4,
+          "files": 6,
           "tools": [
             {
               "name": "phpcs",
@@ -1317,7 +1395,7 @@
       "name": "infra",
       "kinds": {
         "actions": {
-          "files": 15,
+          "files": 16,
           "tools": [
             {
               "name": "prettier",
@@ -1395,7 +1473,7 @@
           ]
         },
         "tf": {
-          "files": 82,
+          "files": 84,
           "tools": [
             {
               "name": "tflint",
@@ -1431,7 +1509,7 @@
       "name": "lambda",
       "kinds": {
         "actions": {
-          "files": 4,
+          "files": 5,
           "tools": [
             {
               "name": "prettier",
@@ -1501,7 +1579,7 @@
       "name": "legunto",
       "kinds": {
         "actions": {
-          "files": 6,
+          "files": 7,
           "tools": [
             {
               "name": "prettier",
@@ -1623,7 +1701,7 @@
       "name": "quibble-action",
       "kinds": {
         "actions": {
-          "files": 5,
+          "files": 6,
           "tools": [
             {
               "name": "prettier",
@@ -1706,7 +1784,7 @@
       "name": "rankingbot",
       "kinds": {
         "actions": {
-          "files": 4,
+          "files": 5,
           "tools": [
             {
               "name": "prettier",
@@ -1789,7 +1867,7 @@
       "name": "remote-gadgets",
       "kinds": {
         "actions": {
-          "files": 4,
+          "files": 5,
           "tools": [
             {
               "name": "prettier",
@@ -1937,7 +2015,7 @@
       "name": "terraform-aws-mediawiki-chart-renderer",
       "kinds": {
         "actions": {
-          "files": 4,
+          "files": 5,
           "tools": [
             {
               "name": "prettier",
@@ -2019,7 +2097,7 @@
       "name": "terraform-github-tacos",
       "kinds": {
         "actions": {
-          "files": 7,
+          "files": 8,
           "tools": [
             {
               "name": "prettier",
@@ -2100,7 +2178,7 @@
           "tools": []
         },
         "yaml": {
-          "files": 2,
+          "files": 3,
           "tools": [
             {
               "name": "prettier",
@@ -2118,7 +2196,7 @@
       "name": "terraform-provider-mediawiki",
       "kinds": {
         "actions": {
-          "files": 2,
+          "files": 4,
           "tools": [
             {
               "name": "prettier",
@@ -2138,6 +2216,32 @@
             }
           ]
         },
+        "js": {
+          "files": 23,
+          "tools": [
+            {
+              "name": "prettier",
+              "required": false
+            },
+            {
+              "name": "biome",
+              "required": false
+            }
+          ]
+        },
+        "json": {
+          "files": 3,
+          "tools": [
+            {
+              "name": "prettier",
+              "required": false
+            },
+            {
+              "name": "biome",
+              "required": false
+            }
+          ]
+        },
         "md": {
           "files": 1,
           "tools": [
@@ -2150,6 +2254,10 @@
               "required": false
             }
           ]
+        },
+        "sh": {
+          "files": 1,
+          "tools": []
         }
       }
     },
@@ -2157,7 +2265,7 @@
       "name": "tweetbot",
       "kinds": {
         "actions": {
-          "files": 4,
+          "files": 5,
           "tools": [
             {
               "name": "prettier",
