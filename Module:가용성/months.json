@@ -717,16 +717,16 @@
     "month": "2027-01",
     "checks": {
       "API": {
-        "hours": 16,
+        "hours": 39,
         "uptime": 1
       },
       "GA4 세션": {
         "hours": 744,
-        "uptime": 0.018817
+        "uptime": 0.049731
       },
       "페미위키:대문": {
-        "hours": 16,
-        "uptime": 0.998925
+        "hours": 39,
+        "uptime": 0.999559
       }
     }
   }
